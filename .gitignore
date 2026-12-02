@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+build-*/
+CMakeUserPresets.json
+compile_commands.json
+*.o
+*.obj
+*.so
+*.so.*
+*.a
+*.wcx
+*.wcx64
+
+# Editor & IDE metadata
+.cache/
+.clangd/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
