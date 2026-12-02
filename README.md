@@ -2,6 +2,7 @@
 
 [![Build Status](https://github.com/mstarczewski/dc-7zip/actions/workflows/ci.yml/badge.svg)](https://github.com/mstarczewski/dc-7zip/actions/workflows/ci.yml)
 [![Latest Release](https://img.shields.io/github/v/release/mstarczewski/dc-7zip?include_prereleases&label=Release)](https://github.com/mstarczewski/dc-7zip/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mstarczewski/dc-7zip/total?label=Downloads)](https://github.com/mstarczewski/dc-7zip/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [![Linux](https://img.shields.io/badge/Linux-CachyOS%20%2F%20Arch%20(Qt6)-success?logo=linux&logoColor=white)](#installation-in-double-commander)
